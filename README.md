@@ -2,6 +2,14 @@
 
 I build Android apps, web interfaces and small automation tools. I like giving practical software a little anime and cyberpunk character.
 
+## Storage and backup tools
+
+**[DiskLens](https://github.com/ShivendraNova/disklens-rs)** · Find large folders and duplicate files. Open a standalone HTML report to explore matching paths, or export JSON for automation. Hard links count once.
+
+**[VaultDiff](https://github.com/ShivendraNova/vaultdiff)** · Check a restored backup against a saved BLAKE3 snapshot. See changed, missing and added files alongside possible moves.
+
+Both run locally and leave the scanned files untouched.
+
 ## Rust tools for your next pull request
 
 All three tools run offline with no external crates. The examples show what each tool reports.
